@@ -82,7 +82,7 @@
               </filters>
               <transformers>
                 <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                  <mainClass>com.vibe.pdf2ofd.App</mainClass>
+                  <mainClass>com.vibe.pdf2ofd.Launcher</mainClass>
                 </transformer>
               </transformers>
             </configuration>
@@ -96,7 +96,7 @@
         <version>1.9.1</version>
         <configuration>
           <name>PDF2OFD</name>
-          <vendor>Vibe Coding</vendor>
+          <vendor>huqi</vendor>
           <appVersion>${project.version}</appVersion>
           <type>dmg</type>
           <input>${project.build.directory}</input>

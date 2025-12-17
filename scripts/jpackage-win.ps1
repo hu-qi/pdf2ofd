@@ -1,9 +1,9 @@
 Param(
   [string]$AppName = "PDF2OFD",
-  [string]$Vendor = "Vibe Coding",
+  [string]$Vendor = "huqi",
   [string]$Version = "0.1.0",
   [string]$MainJar = "target/pdf2ofd-0.1.0.jar",
-  [string]$MainClass = "com.vibe.pdf2ofd.App",
+  [string]$MainClass = "com.vibe.pdf2ofd.Launcher",
   [string]$IconIco = "src/main/resources/icon.ico"
 )
 

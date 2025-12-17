@@ -1,6 +1,6 @@
-com/vibe/pdf2ofd/PdfToOfdService.class
 com/vibe/pdf2ofd/MainView$JobRow.class
 com/vibe/pdf2ofd/MainView$JobRow$State.class
 com/vibe/pdf2ofd/App.class
-com/vibe/pdf2ofd/MainView$ProgressBarTableCell.class
 com/vibe/pdf2ofd/MainView.class
+com/vibe/pdf2ofd/PdfToOfdService.class
+com/vibe/pdf2ofd/MainView$ProgressBarTableCell.class
