@@ -21,7 +21,7 @@ $jpackageArgs = @(
   "--dest", "target/installer",
   "--main-jar", (Split-Path -Leaf $MainJar),
   "--main-class", $MainClass,
-  "--jvm-args", "-Xmx1024m"
+  "--java-options", "-Xmx1024m"
 )
 
 if (Test-Path $IconIco) {
