@@ -21,7 +21,10 @@ $jpackageArgs = @(
   "--dest", "target/installer",
   "--main-jar", (Split-Path -Leaf $MainJar),
   "--main-class", $MainClass,
-  "--java-options", "-Xmx1024m"
+  "--java-options", "-Xmx1024m",
+  "--win-shortcut",
+  "--win-menu",
+  "--win-dir-chooser"
 )
 
 if (Test-Path $IconIco) {
